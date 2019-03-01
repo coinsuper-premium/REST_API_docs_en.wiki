@@ -22,8 +22,8 @@ Update Log
 
 #### API Request URI Prefix
 
-- API Request URI Prefix: https://api-fix-premium.coinsuper.com
-- API Request URI example(Personal Asset Information): https://api-fix-premium.coinsuper.com/api/v1/asset/userAssetInfo
+- API Request URI Prefix: https://api-rest.premium.coinsuper.com
+- API Request URI example(Personal Asset Information): https://api-rest.premium.coinsuper.com/api/v1/asset/userAssetInfo
 
 #### API Specifications
 
